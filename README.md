@@ -31,7 +31,11 @@ Click the button below to add this source directly to **Morphe Manager**, or cop
 ## Patches list
 
 <!-- PATCHES_START -->
-*The automated patches list and [PATCHES.md](PATCHES.md) are generated on release by GitHub Actions.*
+> **[v1.0.0](https://github.com/supSugam/edits-morphe-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**6 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | <img src="https://publicmetadata.co.uk/com.instagram.basel" width="24" height="24" align="absmiddle" alt=""> [**Edits**](PATCHES.md#edits-cominstagrambasel) | 6 | `410.0.0.62.71` | [`com.instagram.basel`](https://play.google.com/store/apps/details?id=com.instagram.basel) |
 <!-- PATCHES_END -->
 
 ## Building locally
