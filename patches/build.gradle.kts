@@ -16,9 +16,9 @@ patches {
     about {
         name = "supSugam Edits Patches"
         description = "Morphe patches for Instagram Edits (com.instagram.basel)"
-        source = "git@github.com:supSugam/edits-morphe-patches.git"
+        source = "https://github.com/supSugam/edits-morphe-patches.git"
         author = "Sugam"
-        contact = "na"
+        contact = "https://github.com/supSugam/edits-morphe-patches/issues"
         website = "https://github.com/supSugam/edits-morphe-patches"
         license = "GPLv3"
     }
