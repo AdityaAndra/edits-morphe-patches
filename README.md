@@ -1,18 +1,16 @@
-# 👋🧩 Morphe Patches template
+# 🎬🧩 Edits Morphe Patches
 
-Template repository for Morphe Patches.
+Open-source client-side **Morphe** patches for **Edits: Video Editor** ("Edits, an Instagram app", `com.instagram.basel`).
 
 ## ❓ About
 
-Patches for apps I like.
-
-<!-- TODO: Update this about section with a brief introduction/summary about this repo and what it offers. -->
+Client-side patches targeting `com.instagram.basel` to improve local creator workflows (offline/no-login access, watermark-free & unrestricted local exports, typography/UI cleanup, and telemetry removal).
 
 ### How to use these patches
 
-Click the button below, or manually add this repo url to Morphe Manager: https://github.com/xyz-user/xyz-patches
+Click the button below, or manually add this repo url to Morphe Manager: https://github.com/supSugam/edits-morphe-patches
 
-<a href="https://morphe.software/add-source?github=xyz-user/xyz-patches">
+<a href="https://morphe.software/add-source?github=supSugam/edits-morphe-patches">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
@@ -147,4 +145,4 @@ See the [Morphe documentation](https://github.com/MorpheApp/morphe-documentation
 
 ## 📜 License
 
-UserXYZ Patches are licensed under the [GNU General Public License v3.0](LICENSE)
+supSugam Edits Patches are licensed under the [GNU General Public License v3.0](LICENSE)

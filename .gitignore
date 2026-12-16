@@ -117,8 +117,12 @@ gradle-app.setting
 # # Work around https://youtrack.jetbrains.com/issue/IDEA-116898
 # gradle/wrapper/gradle-wrapper.properties
 
-# Potentially copyrighted test APK
+# Potentially copyrighted test APK & Morphe workspace
 *.apk
+*.apkm
+*.apks
+*.xapk
+workspace/
 
 # Ignore vscode config
 .vscode/
