@@ -1,3 +1,9 @@
+## [1.0.1](https://github.com/AdityaAndra/edits-morphe-patches/compare/v1.0.0...v1.0.1) (2026-12-19)
+
+### 🐛 Bug Fixes
+
+* **basel:** retarget Hide update banner fingerprint for 459.x ([203b031](https://github.com/AdityaAndra/edits-morphe-patches/commit/203b0312119ce9e32b900ec352bb94f171c8889e))
+
 ## 1.0.0 (2026-12-19)
 
 ### ✨ New Features
