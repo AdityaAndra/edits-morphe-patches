@@ -15,9 +15,9 @@ internal object Constants {
         ),
         targets = listOf(
             AppTarget(
-                version = "410.0.0.62.71",
+                version = "459.0.0.54.68",
                 minSdk = 28,
-                versionCodes = mapOf(SupportedAbi.ARM64_V8A to 861001207),
+                versionCodes = mapOf(SupportedAbi.ARM64_V8A to 865901234),
             ),
         ),
     )
