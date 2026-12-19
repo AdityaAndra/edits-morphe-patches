@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.0** (`main`) · **6 patches** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.0** (`main`) · **7 patches** across **1 app** · back to [README](README.md)
 
 ---
 
@@ -8,10 +8,11 @@
 
 <img src="https://publicmetadata.co.uk/com.instagram.basel" width="48" height="48" alt="">
 
-**Supported versions:** `410.0.0.62.71`
+**Supported versions:** `459.0.0.54.68`
 
 | Patch | Details |
 |---|---|
+| **Clone app** | Changes the app package name to allow installing Edits alongside the official app, or installing it multiple times. By default ".morphe" is appended to the package name. Each cloned install must use a unique package name. Cloning may cause crashes or other unexpected behavior.<br><sub>Options: Package name, Update permissions, Update providers</sub> |
 | **Disable telemetry** | Disables Meta Analytics2/Falco event logging, batch uploads, periodic device info reporting, and DetectKit telemetry. |
 | **Export Instagram fonts** | Long-press any font in the text editor font picker to save or share its native TTF/OTF file. |
 | **Hide update banner** | Hides the out-of-date app build update banner on the Projects screen. |

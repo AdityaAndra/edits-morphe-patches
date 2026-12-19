@@ -3,6 +3,67 @@
   "version": "1.0.0",
   "patches": [
     {
+      "name": "Clone app",
+      "description": "Changes the app package name to allow installing Edits alongside the official app, or installing it multiple times. By default \".morphe\" is appended to the package name. Each cloned install must use a unique package name. Cloning may cause crashes or other unexpected behavior.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.instagram.basel",
+          "name": "Edits",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": null,
+          "signatures": [
+            "5367570bad488d8da6a0fab78d9766a1a4c23c3c70fac0ad2e91c8f0bd58b432"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "459.0.0.54.68",
+              "versionCodes": {
+                "ARM64_V8A": 865901234
+              },
+              "isExperimental": false,
+              "minSdk": 28,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "packageName",
+          "title": "Package name",
+          "description": "Package name to use for the cloned app.",
+          "required": true,
+          "type": "kotlin.String",
+          "default": "Default",
+          "values": {
+            "Default": "Default"
+          }
+        },
+        {
+          "key": "updatePermissions",
+          "title": "Update permissions",
+          "description": "Update custom permissions declared by the app. Fixes installation conflicts, but can break features in certain apps.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        },
+        {
+          "key": "updateProviders",
+          "title": "Update providers",
+          "description": "Update provider names declared by the app. Fixes installation conflicts, but can break features in certain apps.",
+          "required": false,
+          "type": "kotlin.Boolean",
+          "default": true,
+          "values": null
+        }
+      ]
+    },
+    {
       "name": "Disable telemetry",
       "description": "Disables Meta Analytics2/Falco event logging, batch uploads, periodic device info reporting, and DetectKit telemetry.",
       "default": true,
@@ -20,9 +81,9 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "410.0.0.62.71",
+              "version": "459.0.0.54.68",
               "versionCodes": {
-                "ARM64_V8A": 861001207
+                "ARM64_V8A": 865901234
               },
               "isExperimental": false,
               "minSdk": 28,
@@ -51,9 +112,9 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "410.0.0.62.71",
+              "version": "459.0.0.54.68",
               "versionCodes": {
-                "ARM64_V8A": 861001207
+                "ARM64_V8A": 865901234
               },
               "isExperimental": false,
               "minSdk": 28,
@@ -82,9 +143,9 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "410.0.0.62.71",
+              "version": "459.0.0.54.68",
               "versionCodes": {
-                "ARM64_V8A": 861001207
+                "ARM64_V8A": 865901234
               },
               "isExperimental": false,
               "minSdk": 28,
@@ -113,9 +174,9 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "410.0.0.62.71",
+              "version": "459.0.0.54.68",
               "versionCodes": {
-                "ARM64_V8A": 861001207
+                "ARM64_V8A": 865901234
               },
               "isExperimental": false,
               "minSdk": 28,
@@ -144,9 +205,9 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "410.0.0.62.71",
+              "version": "459.0.0.54.68",
               "versionCodes": {
-                "ARM64_V8A": 861001207
+                "ARM64_V8A": 865901234
               },
               "isExperimental": false,
               "minSdk": 28,
@@ -175,9 +236,9 @@
           "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "410.0.0.62.71",
+              "version": "459.0.0.54.68",
               "versionCodes": {
-                "ARM64_V8A": 861001207
+                "ARM64_V8A": 865901234
               },
               "isExperimental": false,
               "minSdk": 28,
