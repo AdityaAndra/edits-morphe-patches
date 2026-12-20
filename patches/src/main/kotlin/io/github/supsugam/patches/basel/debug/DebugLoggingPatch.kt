@@ -8,19 +8,23 @@ import io.github.supsugam.patches.shared.Constants
 private const val MC_LOG_TAG = "MORPHE_DEBUG_MC"
 private const val AUDIO_LOG_TAG = "MORPHE_DEBUG_AUDIO"
 
+// Uses temporary registers (t0, t1, ...) which the patcher maps to registers that
+// are genuinely free at this point in the method, growing the method's register
+// count if needed. Using literal v0/v1 here would silently clobber whatever the
+// original method already keeps in those registers - causing crashes.
 private val MC_LOG_SMALI = """
     invoke-static {p1, p2}, Ljava/lang/Long;->toString(J)Ljava/lang/String;
-    move-result-object v0
-    const-string v1, "$MC_LOG_TAG"
-    invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+    move-result-object t0
+    const-string t1, "$MC_LOG_TAG"
+    invoke-static {t1, t0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 """.trimIndent()
 
 private val AUDIO_LOG_SMALI = """
-    new-instance v0, Ljava/lang/Exception;
-    const-string v1, "AudioOverlayTrack-ctor"
-    invoke-direct {v0, v1}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
-    const-string v1, "$AUDIO_LOG_TAG"
-    invoke-static {v1, v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    new-instance t0, Ljava/lang/Exception;
+    const-string t1, "AudioOverlayTrack-ctor"
+    invoke-direct {t0, t1}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
+    const-string t1, "$AUDIO_LOG_TAG"
+    invoke-static {t1, t1, t0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 """.trimIndent()
 
 // Six known MobileConfig layer implementations in the 459.0.0.54.68 build.
