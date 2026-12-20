@@ -31,11 +31,11 @@ Click the button below to add this source directly to **Morphe Manager**, or cop
 ## Patches list
 
 <!-- PATCHES_START -->
-> **[v1.0.4](https://github.com/AdityaAndra/edits-morphe-patches/releases/tag/v1.0.4)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**8 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.5](https://github.com/AdityaAndra/edits-morphe-patches/releases/tag/v1.0.5)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**9 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| 1 | <img src="https://publicmetadata.co.uk/com.instagram.basel" width="24" height="24" align="absmiddle" alt=""> [**Edits**](PATCHES.md#edits-cominstagrambasel) | 8 | `459.0.0.54.68` | [`com.instagram.basel`](https://play.google.com/store/apps/details?id=com.instagram.basel) |
+| 1 | <img src="https://publicmetadata.co.uk/com.instagram.basel" width="24" height="24" align="absmiddle" alt=""> [**Edits**](PATCHES.md#edits-cominstagrambasel) | 9 | `459.0.0.54.68` | [`com.instagram.basel`](https://play.google.com/store/apps/details?id=com.instagram.basel) |
 <!-- PATCHES_END -->
 
 ## Building locally

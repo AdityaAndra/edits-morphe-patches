@@ -1,3 +1,9 @@
+## [1.0.5](https://github.com/AdityaAndra/edits-morphe-patches/compare/v1.0.4...v1.0.5) (2026-12-20)
+
+### 🐛 Bug Fixes
+
+* **debug:** document target build for telemetry diagnostic patch ([cd32f56](https://github.com/AdityaAndra/edits-morphe-patches/commit/cd32f56cf1d0f41d4987b38566c8a27a532d1b51))
+
 ## [1.0.4](https://github.com/AdityaAndra/edits-morphe-patches/compare/v1.0.3...v1.0.4) (2026-12-20)
 
 ### 🐛 Bug Fixes
