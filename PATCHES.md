@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.1** (`main`) · **7 patches** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.2** (`main`) · **8 patches** across **1 app** · back to [README](README.md)
 
 ---
 
@@ -13,6 +13,7 @@
 | Patch | Details |
 |---|---|
 | **Clone app** | Changes the app package name to allow installing Edits alongside the official app, or installing it multiple times. By default ".morphe" is appended to the package name. Each cloned install must use a unique package name. Cloning may cause crashes or other unexpected behavior.<br><sub>Options: Package name, Update permissions, Update providers</sub> |
+| **Debug: Log MobileConfig + AudioOverlayTrack** | Temporary diagnostic patch (not for release) - logs every MobileConfig flag lookup and every AudioOverlayTrack construction (with a stack trace) to logcat, to find the current IDs/call sites for the broken Unlock fonts and Unrestricted audio export patches. |
 | **Disable telemetry** | Disables Meta Analytics2/Falco event logging, batch uploads, periodic device info reporting, and DetectKit telemetry. |
 | **Export Instagram fonts** | Long-press any font in the text editor font picker to save or share its native TTF/OTF file. |
 | **Hide update banner** | Hides the out-of-date app build update banner on the Projects screen. |

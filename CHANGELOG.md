@@ -1,3 +1,9 @@
+## [1.0.2](https://github.com/AdityaAndra/edits-morphe-patches/compare/v1.0.1...v1.0.2) (2026-12-20)
+
+### 🐛 Bug Fixes
+
+* **basel:** finalize TypefaceRepositoryFactory fingerprint for 459.x ([9c2d04f](https://github.com/AdityaAndra/edits-morphe-patches/commit/9c2d04fe122d4fe9c12f7ec58f9ea4bc5bd4a553))
+
 ## [1.0.1](https://github.com/AdityaAndra/edits-morphe-patches/compare/v1.0.0...v1.0.1) (2026-12-19)
 
 ### 🐛 Bug Fixes
