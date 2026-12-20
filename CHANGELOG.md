@@ -1,3 +1,9 @@
+## [1.0.4](https://github.com/AdityaAndra/edits-morphe-patches/compare/v1.0.3...v1.0.4) (2026-12-20)
+
+### 🐛 Bug Fixes
+
+* **basel:** retarget Unlock custom font import and gated fonts for 459.x ([71ed170](https://github.com/AdityaAndra/edits-morphe-patches/commit/71ed170b882a4c05a210e96508287a33b9e72a35))
+
 ## [1.0.3](https://github.com/AdityaAndra/edits-morphe-patches/compare/v1.0.2...v1.0.3) (2026-12-20)
 
 ### 🐛 Bug Fixes

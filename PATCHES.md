@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.0.3** (`main`) · **8 patches** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.0.4** (`main`) · **8 patches** across **1 app** · back to [README](README.md)
 
 ---
 
@@ -18,7 +18,7 @@
 | **Export Instagram fonts** | Long-press any font in the text editor font picker to save or share its native TTF/OTF file. |
 | **Hide update banner** | Hides the out-of-date app build update banner on the Projects screen. |
 | **Restore Meta signature trust** | Spoofs Meta's signing certificate for re-signed Edits APKs to preserve app integrity and IG sharing. |
-| **Unlock custom font import and gated fonts** | Enables importing custom .ttf/.otf fonts and unlocks MobileConfig-gated fonts and font tabs. |
+| **Unlock custom font import and gated fonts** | Enables importing custom .ttf/.otf fonts and unlocks MobileConfig-gated/seasonal fonts. The separate 'Saved' and 'Featured' font tab unlocks are not available on this app version - their target methods could not be reliably identified (see UnlockFontsFingerprints.kt for details). |
 | **Unrestricted audio export** | Prevents Edits from blocking local export or muting copyrighted/licensed audio during export and IG sharing. |
 
 ---
