@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-19T21:21:17",
-  "description": "## [1.0.1](https://github.com/AdityaAndra/edits-morphe-patches/compare/v1.0.0...v1.0.1) (2026-12-19)\n\n### 🐛 Bug Fixes\n\n* **basel:** retarget Hide update banner fingerprint for 459.x ([203b031](https://github.com/AdityaAndra/edits-morphe-patches/commit/203b0312119ce9e32b900ec352bb94f171c8889e))",
-  "download_url": "https://github.com/AdityaAndra/edits-morphe-patches/releases/download/v1.0.1/patches-1.0.1.mpp",
+  "created_at": "2026-12-20T12:23:28",
+  "description": "## [1.0.2](https://github.com/AdityaAndra/edits-morphe-patches/compare/v1.0.1...v1.0.2) (2026-12-20)\n\n### 🐛 Bug Fixes\n\n* **basel:** finalize TypefaceRepositoryFactory fingerprint for 459.x ([9c2d04f](https://github.com/AdityaAndra/edits-morphe-patches/commit/9c2d04fe122d4fe9c12f7ec58f9ea4bc5bd4a553))",
+  "download_url": "https://github.com/AdityaAndra/edits-morphe-patches/releases/download/v1.0.2/patches-1.0.2.mpp",
   "signature_download_url": "",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "public_key": "cvCLcf2AnJQcxSkysu8sE5kQ41xWuJPr78SxJlBzCbk="
 }
