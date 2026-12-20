@@ -1,3 +1,9 @@
+## [1.0.3](https://github.com/AdityaAndra/edits-morphe-patches/compare/v1.0.2...v1.0.3) (2026-12-20)
+
+### 🐛 Bug Fixes
+
+* **debug:** use temporary registers to avoid clobbering live state ([8ab5026](https://github.com/AdityaAndra/edits-morphe-patches/commit/8ab50262d0da1b71f76f568667448bcde3a5bee8))
+
 ## [1.0.2](https://github.com/AdityaAndra/edits-morphe-patches/compare/v1.0.1...v1.0.2) (2026-12-20)
 
 ### 🐛 Bug Fixes
