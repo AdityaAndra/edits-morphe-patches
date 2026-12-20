@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-20T13:41:29",
-  "description": "## [1.0.4](https://github.com/AdityaAndra/edits-morphe-patches/compare/v1.0.3...v1.0.4) (2026-12-20)\n\n### 🐛 Bug Fixes\n\n* **basel:** retarget Unlock custom font import and gated fonts for 459.x ([71ed170](https://github.com/AdityaAndra/edits-morphe-patches/commit/71ed170b882a4c05a210e96508287a33b9e72a35))",
-  "download_url": "https://github.com/AdityaAndra/edits-morphe-patches/releases/download/v1.0.4/patches-1.0.4.mpp",
+  "created_at": "2026-12-20T14:14:50",
+  "description": "## [1.0.5](https://github.com/AdityaAndra/edits-morphe-patches/compare/v1.0.4...v1.0.5) (2026-12-20)\n\n### 🐛 Bug Fixes\n\n* **debug:** document target build for telemetry diagnostic patch ([cd32f56](https://github.com/AdityaAndra/edits-morphe-patches/commit/cd32f56cf1d0f41d4987b38566c8a27a532d1b51))",
+  "download_url": "https://github.com/AdityaAndra/edits-morphe-patches/releases/download/v1.0.5/patches-1.0.5.mpp",
   "signature_download_url": "",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "public_key": "cvCLcf2AnJQcxSkysu8sE5kQ41xWuJPr78SxJlBzCbk="
 }
