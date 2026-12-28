@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-20T14:14:50",
-  "description": "## [1.0.5](https://github.com/AdityaAndra/edits-morphe-patches/compare/v1.0.4...v1.0.5) (2026-12-20)\n\n### 🐛 Bug Fixes\n\n* **debug:** document target build for telemetry diagnostic patch ([cd32f56](https://github.com/AdityaAndra/edits-morphe-patches/commit/cd32f56cf1d0f41d4987b38566c8a27a532d1b51))",
-  "download_url": "https://github.com/AdityaAndra/edits-morphe-patches/releases/download/v1.0.5/patches-1.0.5.mpp",
+  "created_at": "2026-12-28T08:36:07",
+  "description": "## [1.0.6](https://github.com/AdityaAndra/edits-morphe-patches/compare/v1.0.5...v1.0.6) (2026-12-28)\n\n### 🐛 Bug Fixes\n\n* **signing:** replace inherited upstream signing key with fork's own key ([35aa6fb](https://github.com/AdityaAndra/edits-morphe-patches/commit/35aa6fb1bc50d8700fd087396184e29fdfab42f4))",
+  "download_url": "https://github.com/AdityaAndra/edits-morphe-patches/releases/download/v1.0.6/patches-1.0.6.mpp",
   "signature_download_url": "",
-  "version": "1.0.5",
-  "public_key": "cvCLcf2AnJQcxSkysu8sE5kQ41xWuJPr78SxJlBzCbk="
+  "version": "1.0.6",
+  "public_key": "L89F/jbh5qztTUBaGxwLERRNs140jWaQvNCES+5Uj6M="
 }
