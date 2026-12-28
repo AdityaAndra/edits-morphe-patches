@@ -1,3 +1,9 @@
+## [1.0.6](https://github.com/AdityaAndra/edits-morphe-patches/compare/v1.0.5...v1.0.6) (2026-12-28)
+
+### 🐛 Bug Fixes
+
+* **signing:** replace inherited upstream signing key with fork's own key ([35aa6fb](https://github.com/AdityaAndra/edits-morphe-patches/commit/35aa6fb1bc50d8700fd087396184e29fdfab42f4))
+
 ## [1.0.5](https://github.com/AdityaAndra/edits-morphe-patches/compare/v1.0.4...v1.0.5) (2026-12-20)
 
 ### 🐛 Bug Fixes
